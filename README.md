@@ -22,9 +22,9 @@ This repo is your home base for the next six weeks. Every module has its own fol
 | 04 | [AWS Cloud Foundations](modules/04-aws-cloud-foundations/) | 2 | Both | Multi-AZ VPC on AWS | ✅ Ready |
 | 05 | [Amazon EKS & Microservices](modules/05-eks-microservices/) | 3 | Both | Microservices on EKS | ✅ Ready |
 | 06 | [Monitoring on EKS](modules/06-monitoring-on-eks/) | 3 | Both | Monitoring on EKS | ✅ Ready |
-| 07 | [CI/CD Pipelines & GitOps](modules/07-cicd-gitops/) | 4 | Both (ArgoCD in Enterprise) | CI/CD & GitOps pipeline | ✅ Part 1 ready · ArgoCD coming soon |
-| 08 | [Terraform for Enterprise](modules/08-terraform/) | 4 | ★ Enterprise | Dev, stage and prod from the same modules | 🚧 Coming soon |
-| 09 | [Troubleshooting, HA/DR & FinOps](modules/09-troubleshooting-ha-dr-finops/) | 5 | Both | Troubleshooting, HA/DR & FinOps | 🚧 Coming soon |
+| 07 | [CI/CD Pipelines & GitOps](modules/07-cicd-gitops/) | 4 | Both (ArgoCD in Enterprise) | CI/CD & GitOps pipeline | ✅ Ready |
+| 08 | [Terraform for Enterprise](modules/08-terraform/) | 4 | ★ Enterprise | Dev, stage and prod from the same modules | ✅ Ready |
+| 09 | [Troubleshooting, HA/DR & FinOps](modules/09-troubleshooting-ha-dr-finops/) | 5 | Both | Troubleshooting, HA/DR & FinOps | ✅ Part 1 ready · Troubleshooting coming soon |
 | 10 | [Job Preparation & Placement](modules/10-job-prep-placement/) | 5 | Both | Job preparation & placement | 🚧 Coming soon |
 | 11 | [Senior DevOps Interview Preparation](modules/11-senior-interview-prep/) | 6 | ★ Enterprise | Senior interview prep | 🚧 Coming soon |
 | 12 | [To be announced](modules/12-coming-soon/) | 6 | To be announced | To be announced | 🚧 Coming soon |
@@ -71,7 +71,13 @@ zidd-4.0/
     │   ├── README.md          ← recording, Prometheus + Grafana, alert to Discord, 10 interview questions
     │   └── images/
     ├── 07-cicd-gitops/
-    │   ├── README.md          ← Part 1: GitHub Actions → ECR → EKS, 10 interview questions
+    │   ├── README.md          ← Part 1: GitHub Actions → EKS · Part 2: ArgoCD GitOps · 15 interview questions
+    │   └── images/
+    ├── 08-terraform/
+    │   ├── README.md          ← recording, 12 steps to remote state, modules and environments, 10 interview questions
+    │   └── images/
+    ├── 09-troubleshooting-ha-dr-finops/
+    │   ├── README.md          ← Part 1: cost optimization & DR interview prep, 14 questions
     │   └── images/
     ├── ...                    ← one folder per module
     └── 12-coming-soon/
@@ -84,7 +90,7 @@ New modules are added here as the weeks go on. Run `git pull` to get the latest.
 
 ## 🚀 Start here
 
-Seven modules are ready (Module 07 Part 1). Do them in this order:
+These modules are ready. Do them in this order:
 
 | Step | Module | What to do |
 |---|---|---|
@@ -94,7 +100,9 @@ Seven modules are ready (Module 07 Part 1). Do them in this order:
 | 4 | 👉 **[Module 04: AWS Cloud Foundations](modules/04-aws-cloud-foundations/README.md)** | Watch the AWS recording, then do the three tasks: IAM users and groups, a static website on S3 + CloudFront, and a VPC built from scratch. **Delete the NAT Gateway when you're done.** |
 | 5 | 👉 **[Module 05: Amazon EKS & Microservices](modules/05-eks-microservices/README.md)** | Three parts, three recordings (files in the [same repo](https://github.com/jadeja-rajpal/kubernetes-zidd3)): **EKS + Ingress**, **Autoscaling** and **Helm**, with one task each. **Delete the cluster when you're done.** |
 | 6 | 👉 **[Module 06: Monitoring on EKS](modules/06-monitoring-on-eks/README.md)** | Watch the monitoring recording, install kube-prometheus-stack, and send a CPU alert to Discord. |
-| 7 | 👉 **[Module 07: CI/CD Pipelines & GitOps](modules/07-cicd-gitops/README.md)** | Watch **Part 1** (code in [Zidd3-cd-cd](https://github.com/jadeja-rajpal/Zidd3-cd-cd)) and build a GitHub Actions pipeline that deploys to EKS on every push. |
+| 7 | 👉 **[Module 07: CI/CD Pipelines & GitOps](modules/07-cicd-gitops/README.md)** | **Part 1:** a GitHub Actions pipeline that deploys to EKS on every push (code in [Zidd3-cd-cd](https://github.com/jadeja-rajpal/Zidd3-cd-cd)). **Part 2 (★ Enterprise):** GitOps with ArgoCD and App-of-Apps (code in [gitops-repo](https://github.com/jadeja-rajpal/gitops-repo)). |
+| 8 | 👉 **[Module 08: Terraform for Enterprise](modules/08-terraform/README.md)** (★ Enterprise) | Watch the Terraform recording (code in [Terraform-zidd3.0](https://github.com/jadeja-rajpal/Terraform-zidd3.0)), learn the basics for free, then build dev, stage and prod from one module with remote state. |
+| 9 | 👉 **[Module 09: Troubleshooting, HA/DR & FinOps](modules/09-troubleshooting-ha-dr-finops/README.md)** | Watch **Part 1**: how to answer **cost optimization** and **disaster recovery** questions in interviews. Practice the 14 questions out loud. |
 
 > Practice on your own VM, WSL2 or a cloud instance. **Never practice on a production server.**
 
