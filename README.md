@@ -25,7 +25,7 @@ This repo is your home base for the next six weeks. Every module has its own fol
 | 07 | [CI/CD Pipelines & GitOps](modules/07-cicd-gitops/) | 4 | Both (ArgoCD in Enterprise) | CI/CD & GitOps pipeline | ✅ Ready |
 | 08 | [Terraform for Enterprise](modules/08-terraform/) | 4 | ★ Enterprise | Dev, stage and prod from the same modules | ✅ Ready |
 | 09 | [Troubleshooting, HA/DR & FinOps](modules/09-troubleshooting-ha-dr-finops/) | 5 | Both | Troubleshooting, HA/DR & FinOps | ✅ Part 1 ready · Troubleshooting coming soon |
-| 10 | [Job Preparation & Placement](modules/10-job-prep-placement/) | 5 | Both | Job preparation & placement | 🚧 Coming soon |
+| 10 | [Job Preparation & Placement](modules/10-job-prep-placement/) | 5 | Both | Job preparation & placement | ✅ Ready |
 | 11 | [Senior DevOps Interview Preparation](modules/11-senior-interview-prep/) | 6 | ★ Enterprise | Senior interview prep | 🚧 Coming soon |
 | 12 | [To be announced](modules/12-coming-soon/) | 6 | To be announced | To be announced | 🚧 Coming soon |
 
@@ -79,6 +79,9 @@ zidd-4.0/
     ├── 09-troubleshooting-ha-dr-finops/
     │   ├── README.md          ← Part 1: cost optimization & DR interview prep, 14 questions
     │   └── images/
+    ├── 10-job-prep-placement/
+    │   ├── README.md          ← resume & Naukri session, how to build your resume, 8 HR questions
+    │   └── images/
     ├── ...                    ← one folder per module
     └── 12-coming-soon/
         └── README.md
@@ -103,6 +106,7 @@ These modules are ready. Do them in this order:
 | 7 | 👉 **[Module 07: CI/CD Pipelines & GitOps](modules/07-cicd-gitops/README.md)** | **Part 1:** a GitHub Actions pipeline that deploys to EKS on every push (code in [Zidd3-cd-cd](https://github.com/jadeja-rajpal/Zidd3-cd-cd)). **Part 2 (★ Enterprise):** GitOps with ArgoCD and App-of-Apps (code in [gitops-repo](https://github.com/jadeja-rajpal/gitops-repo)). |
 | 8 | 👉 **[Module 08: Terraform for Enterprise](modules/08-terraform/README.md)** (★ Enterprise) | Watch the Terraform recording (code in [Terraform-zidd3.0](https://github.com/jadeja-rajpal/Terraform-zidd3.0)), learn the basics for free, then build dev, stage and prod from one module with remote state. |
 | 9 | 👉 **[Module 09: Troubleshooting, HA/DR & FinOps](modules/09-troubleshooting-ha-dr-finops/README.md)** | Watch **Part 1**: how to answer **cost optimization** and **disaster recovery** questions in interviews. Practice the 14 questions out loud. |
+| 10 | 👉 **[Module 10: Job Preparation & Placement](modules/10-job-prep-placement/README.md)** | Watch the resume & Naukri session, build your ATS resume, set up Naukri and LinkedIn, and start applying every day. |
 
 > Practice on your own VM, WSL2 or a cloud instance. **Never practice on a production server.**
 
